@@ -31,7 +31,7 @@ function probe(host,port,bed){
 function check(){
   if(!CFG.ip){S.java=S.bedrock=null;S.fail=false;S.checked=new Date();hist();render();return Promise.resolve()}
   return Promise.all([probe(CFG.ip,CFG.port||25565,false),probe(BIP,CFG.bedrockPort||19266,true)])
-  .then(function(r){S.java=r[0];S.bedrock=r[1];S.fail=!r[0]&&!r[1];S.checked=new Date();hist();render()})}
+  .then(function(r){S.java=r[0];S.bedrock=r[1];if(BIP===CFG.ip&&r[0]&&r[0].online&&!(r[1]&&r[1].online))S.bedrock={online:true,follow:true};S.fail=!r[0]&&!r[1];S.checked=new Date();hist();render()})}
 function loadData(){if(!CFG.dataUrl)return Promise.resolve();
   return getJSON(CFG.dataUrl).then(function(d){if(d){for(var k in d)DATA[k]=d[k];applyData()}})}
 
