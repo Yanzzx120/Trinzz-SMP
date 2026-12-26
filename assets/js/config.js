@@ -12,7 +12,7 @@ var CFG={
   tagline:"Server Minecraft **Java dan Bedrock**. Lihat siapa yang online, beli rank, atau langsung gabung.",
   thumb:"assets/img/octo-thumb.jpg", // gambar thumbnail server (file: assets/img/octo-thumb.jpg)
   ip:"play.trinzzsmp.biz.id",                       // IP / domain server (KOSONG — isi nanti, contoh \"play.octonetwork.id\")
-  port:"19266",                     // port Java (KOSONG — isi nanti, biasanya 25565)
+  port:"19334",                     // port Java (KOSONG — isi nanti, biasanya 25565)
   bedrockIp:"play.trinzzsmp.biz.id",                // IP Bedrock (kosongkan jika sama dengan ip)
   bedrockPort:"19266",              // port Bedrock (KOSONG — isi nanti, biasanya 19132)
   // ---- Komunitas (kosong = kartu tampil "SEGERA") ----
