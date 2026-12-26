@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>TRINZZ SMP | Status Server</title>
+<meta name="description" content="Status live server TRINZZ SMP: online atau offline, jumlah pemain, dan versi untuk Java dan Bedrock.">
+<link rel="canonical" href="https://store.trinzzsmp.biz.id/pages/status.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TRINZZ SMP">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://store.trinzzsmp.biz.id/pages/status.html">
+<meta property="og:title" content="TRINZZ SMP | Status Server">
+<meta property="og:description" content="Status live server TRINZZ SMP: online atau offline, jumlah pemain, dan versi untuk Java dan Bedrock.">
+<meta property="og:image" content="https://store.trinzzsmp.biz.id/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo TRINZZ SMP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+<link rel="icon" href="../assets/img/octo-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="../assets/css/style.css?v=86">
+<script src="../assets/js/theme.js?v=86"></script>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/img/pwa-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Outfit:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@700&display=swap">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="logo" data-px="octo"></span><b data-cfg="logo">TRINZZ</b><span data-cfg="logoSub">SMP</span></a><span class="dot" id="hdot" role="button" title="Status server, ketuk untuk refresh"></span><span class="hclock" id="hclock" role="timer" aria-label="Waktu sekarang"><b id="hcT">--.--.--</b><small id="hcD">--</small></span><button class="rnd" data-theme-toggle aria-label="Ganti tema"><span data-i="moon"></span></button></header>
+<main>
+<section class="view" id="status"><div class="phead" style="--c:var(--a3)"><div class="pt"><h1>Status</h1><p>Pantau server secara langsung</p><button class="btn sm g" id="refresh2"><span data-i="refresh"></span>Refresh</button></div><span class="pic" data-px="status"></span></div>
+<div class="warn" id="sfail">Gagal mengambil status. Cek koneksi internet kamu.</div>
+<div class="box spr" style="--c:var(--a2)"><div class="spt"><span class="lbl">Pemain online</span><b class="spv" id="sp">--</b><small>Puncak <b id="cPeak">--</b>, rata-rata <b id="cAvg">--</b></small></div><svg class="spk" id="chart" viewBox="0 0 160 48" preserveAspectRatio="none" role="img" aria-label="Grafik riwayat"></svg></div>
+<div class="box spr" style="--c:var(--a3)"><div class="spt"><span class="lbl"><i class="orb" id="oj"></i>Java Edition</span><b class="stv" id="sj">--</b><small class="mono" id="mJt">--</small></div><svg class="spk" id="sJ" viewBox="0 0 160 48" preserveAspectRatio="none" role="img" aria-label="Grafik riwayat"></svg></div>
+<div class="box spr" style="--c:var(--a4)"><div class="spt"><span class="lbl"><i class="orb" id="ob"></i>Bedrock Edition</span><b class="stv" id="sb">--</b><small class="mono" id="mBt">--</small></div><svg class="spk" id="sB" viewBox="0 0 160 48" preserveAspectRatio="none" role="img" aria-label="Grafik riwayat"></svg></div>
+<div class="box spr" style="--c:var(--a5)"><div class="spt"><span class="lbl">Uptime</span><b class="spv" id="ring2N">0%</b><small><b id="cCnt">0</b> pengecekan</small></div><svg class="spk" id="sU" viewBox="0 0 160 48" preserveAspectRatio="none" role="img" aria-label="Grafik riwayat"></svg></div>
+<div class="muted" id="chartNote"></div>
+<details class="box sec" id="sTech"><summary><span class="chip" style="--c:var(--a1)" data-px="info"></span><span class="t">Detail teknis</span></summary>
+ <div class="secb kv kvs"><div><span class="lbl">Versi</span><b id="ver2">--</b></div><div><span class="lbl">Software</span><b id="sw">--</b></div><div><span class="lbl">Hostname</span><b id="hn">--</b></div><div><span class="lbl">Resolved IP</span><b id="rip">--</b></div><div><span class="lbl">Terakhir cek</span><b id="st">--</b></div></div></details>
+<div class="box row2 remind"><div><b>Pengingat server online</b><div class="muted" id="nextRef">--</div></div><button class="btn sm" id="notifyBtn">Aktifkan</button></div>
+<div class="box" id="plugBox" style="display:none"><span class="lbl">Plugin dan mod (<span id="plugCount">0</span>)</span><div id="plugList" class="chips" style="margin-top:12px"></div></div></section>
+</main>
+<footer class="mfoot">
+<div class="fbrand"><b>TRINZZ SMP</b><p>Server Minecraft Java dan Bedrock.</p></div>
+<div><h4>Menu</h4><a href="../index.html">Home</a><a href="rank.html">Store</a><a href="vote.html">Vote</a></div>
+<div><h4>Bantuan</h4><a href="docs.html">Cara join &amp; FAQ</a><a href="status.html">Status server</a></div>
+<div><h4>Komunitas</h4><a data-soc="waGroup" target="_blank" rel="noopener">Grup WhatsApp</a><a data-soc="bugWa" target="_blank" rel="noopener">Lapor bug</a></div>
+<small>2024–2028 TrinzzWeb — TRINZZ SMP Created By yanziiDev</small>
+</footer>
+
+<nav id="dock" aria-label="Menu"><span class="ind"></span><a href="../index.html" data-n="0" title="Home"><span data-px="home"></span><span>Home</span></a><a href="rank.html" data-n="1" title="Store"><span data-px="store"></span><span>Store</span></a><a href="docs.html" data-n="2" title="Docs"><span data-px="docs"></span><span>Docs</span></a><a href="vote.html" data-n="3" title="Vote"><span data-px="vote"></span><span>Vote</span></a><a href="status.html" class="active" data-n="4" title="Status"><span data-px="status"></span><span>Status</span></a><button type="button" class="troli"><span data-px="cart"></span><span>Troli</span><em hidden></em></button></nav>
+<div class="toast" id="toast">IP disalin!</div>
+<script src="../assets/js/config.js?v=86"></script>
+<script src="../assets/js/icons.js?v=86"></script>
+<script src="../assets/js/script.js?v=86"></script>
+<script src="../assets/js/features.js?v=86"></script>
+<script src="../assets/js/extras.js?v=86"></script>
+<script src="../assets/js/nav.js?v=86"></script>
+<script src="../assets/js/motion.js?v=86"></script>
+<script src="../assets/js/blocks.js?v=86"></script>
+</body></html>

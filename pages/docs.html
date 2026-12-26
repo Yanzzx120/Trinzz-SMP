@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>TRINZZ SMP | Cara Join, Rules &amp; FAQ</title>
+<meta name="description" content="Panduan TRINZZ SMP: cara join dari Java dan Bedrock, daftar command, peraturan server, sanksi, dan FAQ.">
+<link rel="canonical" href="https://store.trinzzsmp.biz.id/pages/docs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TRINZZ SMP">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://store.trinzzsmp.biz.id/pages/docs.html">
+<meta property="og:title" content="TRINZZ SMP | Cara Join, Rules &amp; FAQ">
+<meta property="og:description" content="Panduan TRINZZ SMP: cara join dari Java dan Bedrock, daftar command, peraturan server, sanksi, dan FAQ.">
+<meta property="og:image" content="https://store.trinzzsmp.biz.id/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo TRINZZ SMP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+<link rel="icon" href="../assets/img/octo-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="../assets/css/style.css?v=86">
+<script src="../assets/js/theme.js?v=86"></script>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/img/pwa-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Outfit:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@700&display=swap">
+</head>
+<body>
+<header><a class="brand" href="../index.html"><span class="logo" data-px="octo"></span><b data-cfg="logo">TRINZZ</b><span data-cfg="logoSub">SMP</span></a><span class="dot" id="hdot" role="button" title="Status server, ketuk untuk refresh"></span><span class="hclock" id="hclock" role="timer" aria-label="Waktu sekarang"><b id="hcT">--.--.--</b><small id="hcD">--</small></span><button class="rnd" data-theme-toggle aria-label="Ganti tema"><span data-i="moon"></span></button></header>
+<main>
+<section class="view" id="docs"><div class="phead" style="--c:var(--a5)"><div class="pt"><h1>Docs</h1><p>Cara join, command, rules, dan FAQ</p></div><span class="pic" data-px="docs"></span></div>
+ <input class="inp" id="docQ" placeholder="Cari command, rules, atau FAQ" autocomplete="off" style="margin:0">
+ <nav class="jump" aria-label="Lompat ke bagian"><a href="#sJoin">Join</a><a href="#sInfo">Info</a><a href="#sCmd">Command</a><a href="#sRules">Rules</a><a href="#sPun">Sanksi</a><a href="#sFaq">FAQ</a><a href="#sHelp">Bantuan</a></nav>
+ <details class="box sec" id="sJoin" style="--c:var(--a5)" open><summary><span class="chip" style="--c:var(--a5)" data-px="docs"></span><span class="t">Cara join</span><small>versi <span id="docVer">--</span></small></summary>
+  <div class="secb"><div class="tabs"><button class="tab active" data-tab="tJava">Java</button><button class="tab" data-tab="tBed">Bedrock</button></div>
+  <div class="panel active" id="tJava"><ol class="steps" id="javaSteps"></ol>
+   <div class="row2 code"><span class="mono" data-fill="addr"></span><button class="btn sm" data-copy="addr"><span data-i="copy"></span>Salin</button></div></div>
+  <div class="panel" id="tBed"><ol class="steps" id="bedSteps"></ol>
+   <div class="row2 code"><span class="mono">IP: <span data-fill="bip"></span></span><button class="btn sm" data-copy="bip"><span data-i="copy"></span>Salin</button></div>
+   <div class="row2 code"><span class="mono">Port: <span data-fill="bport"></span></span><button class="btn sm" data-copy="bport"><span data-i="copy"></span>Salin</button></div></div></div></details>
+ <details class="box sec" id="sInfo"><summary><span class="chip" style="--c:var(--a1)" data-px="info"></span><span class="t">Info server</span></summary>
+  <div class="secb"><div class="list" id="infoList"></div><span class="lbl" style="display:block;margin:18px 0 10px">Mode game</span><div class="chips" id="modeList"></div></div></details>
+ <details class="box sec" id="sCmd"><summary><span class="chip" style="--c:var(--a2)" data-px="term"></span><span class="t">Command penting</span><small>ketuk untuk salin</small></summary>
+  <div class="secb"><div class="list" id="cmdList"></div></div></details>
+ <details class="box sec" id="sRules"><summary><span class="chip" style="--c:var(--a3)" data-px="scroll"></span><span class="t">Rules server</span></summary>
+  <div class="secb"><div class="list" id="rulesList"></div></div></details>
+ <details class="box sec" id="sPun"><summary><span class="chip" style="--c:var(--cr)" data-px="hammer"></span><span class="t">Sanksi pelanggaran</span></summary>
+  <div class="secb"><div class="list punish" id="punList"></div><p class="muted" style="margin-top:14px">Sanksi bisa langsung naik ke tingkat berat sesuai kasusnya.</p></div></details>
+ <details class="box sec" id="sLapor" style="--c:var(--a5)"><summary><span class="chip" style="--c:var(--a5)" data-px="flag"></span><span class="t">Lapor dan banding</span></summary>
+  <div class="secb"><ol class="steps" style="margin-top:0"><li>Kumpulkan bukti: screenshot atau rekaman, lengkap dengan waktu kejadian.</li><li>Kirim laporan ke admin lewat WhatsApp. Sebut nick pelanggar.</li><li>Mau banding? Sertakan nick, jenis sanksi, dan alasannya. Staff akan meninjau.</li></ol></div></details>
+ <details class="box sec" id="sFaq"><summary><span class="chip" style="--c:var(--a4)" data-px="help"></span><span class="t">FAQ</span></summary>
+  <div class="secb"><div id="faqList"></div></div></details>
+ <details class="box sec" id="sHelp"><summary><span class="chip" style="--c:var(--a2)" data-px="chat"></span><span class="t">Butuh bantuan?</span></summary>
+  <div class="secb"><p style="margin:0 0 14px">Masih bingung? Hubungi Dev atau tanya di komunitas.</p><div class="chips" id="helpBtns"></div></div></details>
+</section>
+</main>
+<footer class="mfoot">
+<div class="fbrand"><b>TRINZZ SMP</b><p>Server Minecraft Java dan Bedrock.</p></div>
+<div><h4>Menu</h4><a href="../index.html">Home</a><a href="rank.html">Store</a><a href="vote.html">Vote</a></div>
+<div><h4>Bantuan</h4><a href="docs.html">Cara join &amp; FAQ</a><a href="status.html">Status server</a></div>
+<div><h4>Komunitas</h4><a data-soc="waGroup" target="_blank" rel="noopener">Grup WhatsApp</a><a data-soc="bugWa" target="_blank" rel="noopener">Lapor bug</a></div>
+<small>2024–2028 TrinzzWeb — TRINZZ SMP Created By yanziiDev</small>
+</footer>
+
+<nav id="dock" aria-label="Menu"><span class="ind"></span><a href="../index.html" data-n="0" title="Home"><span data-px="home"></span><span>Home</span></a><a href="rank.html" data-n="1" title="Store"><span data-px="store"></span><span>Store</span></a><a href="docs.html" class="active" data-n="2" title="Docs"><span data-px="docs"></span><span>Docs</span></a><a href="vote.html" data-n="3" title="Vote"><span data-px="vote"></span><span>Vote</span></a><a href="status.html" data-n="4" title="Status"><span data-px="status"></span><span>Status</span></a><button type="button" class="troli"><span data-px="cart"></span><span>Troli</span><em hidden></em></button></nav>
+<div class="toast" id="toast">IP disalin!</div>
+<script src="../assets/js/config.js?v=86"></script>
+<script src="../assets/js/icons.js?v=86"></script>
+<script src="../assets/js/script.js?v=86"></script>
+<script src="../assets/js/features.js?v=86"></script>
+<script src="../assets/js/extras.js?v=86"></script>
+<script src="../assets/js/nav.js?v=86"></script>
+<script src="../assets/js/motion.js?v=86"></script>
+<script src="../assets/js/blocks.js?v=86"></script>
+</body></html>
